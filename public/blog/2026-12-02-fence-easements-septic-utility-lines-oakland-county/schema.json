@@ -1,0 +1,292 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      "@id": "https://bffence.com/#article-2026-12-02",
+      "headline": "Before the First Post Hole: Utility Easements, Drain Easements, Septic Fields, and the Underground Rules That Decide Where a Fence Can Go in Oakland County",
+      "description": "A Michigan fence contractor's guide to the underground constraints that decide a fence line in Oakland County: what a utility easement actually allows, when the Water Resources Commissioner needs a permit and a $5,000 surety bond, how close a fence can sit to a septic field and its reserve area, and the MISS DIG 811 rules, 48-inch caution zone, and penalties that govern every post hole.",
+      "datePublished": "2026-12-02",
+      "dateModified": "2026-12-02",
+      "author": {
+        "@type": "Organization",
+        "@id": "https://bffence.com/#organization",
+        "name": "BF Fence",
+        "url": "https://bffence.com/"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "@id": "https://bffence.com/#organization",
+        "name": "BF Fence",
+        "url": "https://bffence.com/"
+      },
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "@id": "https://bffence.com/blog/2026-12-02-fence-easements-septic-utility-lines-oakland-county"
+      },
+      "image": "https://bffence.com/blog/2026-12-02-fence-easements-septic-utility-lines-oakland-county/feature_image.png",
+      "articleSection": "Installation Process & Prep",
+      "about": {
+        "@type": "Thing",
+        "name": "Where a wood fence can be installed on an Oakland County, Michigan lot given recorded utility easements, county drain and drainage easements, on-site septic systems with reserve areas, private water supply wells, and private underground lines. Covers what a utility easement grants and whether a fence may be built inside one; Oakland County Water Resources Commissioner permit jurisdiction over county drains and drain easements including the $5,000 contractor surety bond, liability insurance naming the WRC, the $350 easement use agreement plan review fee, and $350 review plus $500 per inspection for a crossing; the fact that pre-1956 county drain easements were not recorded at the Register of Deeds; Oakland County Sanitary Code Article III Section 7.3 isolation distances of 10 feet to property lines and foundations, 50 feet to a private well, 50 feet to surface water, 50 feet to designated county drains and 10 feet to swimming pools, the 5-foot variance provision, and Section 7.2 prohibiting buildings, pavement, pools and stockpiled material over an on-site wastewater system; drainfield lateral puncture risk, equipment compaction, and unmarked septic reserve areas; the MISS DIG Underground Facility Damage Prevention and Safety Act, 2013 PA 174, MCL 460.721 to 460.733, including the 72-hour three-business-day to 14-calendar-day notice window, Positive Response codes, the 48-inch caution zone and soft excavation, the exemption for replacing a fence post in its existing location, private locator requirements for irrigation and landscape lighting and shed feeders and invisible dog fence wire and propane, and misdemeanor penalties up to one year and $5,000 plus Public Service Commission civil fines up to $5,000 per violation; and how the build changes through line offsets, returns, access gates, bollards, gapped panels at swales, hand-dug holes, and protected equipment routes."
+      },
+      "keywords": [
+        "fence utility easement Michigan",
+        "can I build a fence on an easement",
+        "fence over septic field",
+        "septic drainfield fence setback",
+        "Oakland County drain easement fence permit",
+        "MISS DIG 811 fence installation",
+        "who calls 811 homeowner or contractor",
+        "48 inch caution zone fence post",
+        "private utility lines not marked by 811",
+        "fence drainage easement swale",
+        "Oakland County Sanitary Code isolation distances",
+        "fence installation Oakland County",
+        "fence contractor Auburn Hills",
+        "fence contractor Rochester Hills",
+        "wood fence siting Michigan",
+        "wellhead fence clearance Michigan",
+        "septic reserve area fence",
+        "Public Act 174 of 2013 fence",
+        "Water Resources Commissioner drain permit",
+        "fence property line survey Michigan"
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://bffence.com/blog/2026-12-02-fence-easements-septic-utility-lines-oakland-county#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Can I build a fence on a utility easement in Michigan?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Often yes, but the recorded easement controls. Many residential utility easements allow a fence as long as the utility keeps access, and many utilities reserve the right to remove or relocate anything inside the strip at the owner's expense. Read the easement language and confirm with the utility before building."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can I put a fence over my septic drainfield?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Nothing in the Oakland County Sanitary Code bans a wood fence over a drainfield the way it bans buildings and pavement, but posts puncture laterals and equipment compacts the absorption area. The practical rule is to keep every post and every wheel off the drainfield and its reserve area, and to build outside the system."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How do I find out if my property has a utility or drainage easement?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Start with the plat map and deed, which usually show or reference recorded easements. A survey puts them on the ground. For county drains, the Water Resources Commissioner's office keeps a file, and on pre-1956 subdivisions that file may show an easement that was never recorded at the Register of Deeds."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Does the fence contractor call 811, or do I?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "The excavator calls. If you hire a contractor, the contractor places the dig notice and is responsible for it. If you are installing the fence yourself, the call is yours. A homeowner's ticket does not cover a contractor's crew, and the reverse is also true."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What is the four-foot caution zone, and does it apply to fence posts?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Michigan sets a 48-inch caution zone on either side of utility marks. Inside it, you must expose the facility by soft excavation, such as hand digging, before using power equipment. That applies to fence posts, which is why a run crossing marked lines usually gets several holes dug by hand."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Do I need an Oakland County permit to put a fence near a county drain?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes, if any work falls within a county drain or a county drain easement. A permit is required from the Water Resources Commissioner, and the contractor must be bonded with that office, carrying a $5,000 surety bond and liability insurance naming the WRC as additional insured."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What happens if a fence post hits a private line that MISS DIG did not mark?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "MISS DIG marks public utilities only. Irrigation, landscape lighting, shed feeders, invisible dog fence wire, propane, and septic lines are private. If a post hits one, stop, expose the line by hand, and reroute the post or repair the line before continuing. A private locator before digging is cheaper than a repair after."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can a fence cause drainage problems in my yard?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. A solid fence across a swale or drainage easement acts as a dam, holding water on the uphill side and starving the downhill side. Set posts outside the flow line, leave the bottom of the run open through the low point, or stop and return the fence short of the swale."
+          }
+        }
+      ]
+    },
+    {
+      "@type": "LocalBusiness",
+      "@id": "https://bffence.com/#localbusiness",
+      "name": "BF Fence",
+      "legalName": "Renowned Value Restoration LLC",
+      "description": "Custom residential and commercial wooden fence installation, repair, cleaning, staining and restoration serving Oakland County, Michigan. Cedar and treated-wood privacy fencing built to Michigan frost depth with posts set 48 inches in concrete, plus pre-installation site review for utility easements, county drain and drainage easements, septic system and reserve area locations, wellhead access and private underground lines, line-item written estimates, permit coordination, gate construction and hardware, post reset, section repair, and fence washing, brightening, staining and sealing across Troy, Auburn Hills, Rochester Hills, Rochester, Novi, Bloomfield Township, Clarkston, Lake Orion and the surrounding communities.",
+      "url": "https://bffence.com/",
+      "logo": "https://bffence.com/wp-content/uploads/logo.png",
+      "image": "https://bffence.com/blog/2026-12-02-fence-easements-septic-utility-lines-oakland-county/feature_image.png",
+      "telephone": "(248)604-6168",
+      "email": "estimate@bffence.com",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "2711 Williamsburg Cir",
+        "addressLocality": "Auburn Hills",
+        "addressRegion": "MI",
+        "postalCode": "48326",
+        "addressCountry": "US"
+      },
+      "areaServed": [
+        {
+          "@type": "City",
+          "name": "Troy"
+        },
+        {
+          "@type": "City",
+          "name": "Auburn Hills"
+        },
+        {
+          "@type": "City",
+          "name": "Rochester Hills"
+        },
+        {
+          "@type": "City",
+          "name": "Rochester"
+        },
+        {
+          "@type": "City",
+          "name": "Novi"
+        },
+        {
+          "@type": "City",
+          "name": "Bloomfield Hills"
+        },
+        {
+          "@type": "City",
+          "name": "Birmingham"
+        },
+        {
+          "@type": "City",
+          "name": "Clawson"
+        },
+        {
+          "@type": "City",
+          "name": "Royal Oak"
+        },
+        {
+          "@type": "City",
+          "name": "Madison Heights"
+        },
+        {
+          "@type": "City",
+          "name": "Lake Orion"
+        },
+        {
+          "@type": "City",
+          "name": "Clarkston"
+        },
+        {
+          "@type": "City",
+          "name": "Waterford"
+        },
+        {
+          "@type": "City",
+          "name": "White Lake"
+        },
+        {
+          "@type": "City",
+          "name": "Pontiac"
+        },
+        {
+          "@type": "AdministrativeArea",
+          "name": "Bloomfield Township"
+        },
+        {
+          "@type": "AdministrativeArea",
+          "name": "Independence Township"
+        },
+        {
+          "@type": "AdministrativeArea",
+          "name": "Orion Township"
+        },
+        {
+          "@type": "AdministrativeArea",
+          "name": "Oakland County"
+        }
+      ],
+      "priceRange": "$$",
+      "openingHoursSpecification": {
+        "@type": "OpeningHoursSpecification",
+        "dayOfWeek": [
+          "Monday",
+          "Tuesday",
+          "Wednesday",
+          "Thursday",
+          "Friday"
+        ],
+        "opens": "08:00",
+        "closes": "17:00"
+      },
+      "sameAs": [
+        "https://www.facebook.com/bffence",
+        "https://nextdoor.com/pages/bffence"
+      ]
+    },
+    {
+      "@type": "Service",
+      "@id": "https://bffence.com/#fence-siting-easement-review",
+      "name": "Fence Siting, Easement Review and Septic-Safe Installation in Oakland County, Michigan",
+      "description": "Pre-installation site review and fence layout for Oakland County properties with recorded utility easements, county drain and drainage easements, on-site septic systems and reserve areas, private wells, and private underground lines. Includes plat and deed review, easement line marking, septic as-built review with the Oakland County Health Division, equipment routing that keeps vehicles and material off absorption areas, MISS DIG 811 dig notice placement and Positive Response verification, hand excavation inside the 48-inch caution zone, Oakland County Water Resources Commissioner permit coordination where a county drain or drain easement is involved, gate and removable panel placement for utility access, gapped panels at swales, and post and panel installation once the layout is cleared.",
+      "provider": {
+        "@type": "LocalBusiness",
+        "@id": "https://bffence.com/#localbusiness"
+      },
+      "serviceType": [
+        "Fence Siting and Layout Review",
+        "Utility Easement Fence Installation",
+        "County Drain Easement Permit Coordination",
+        "Septic-Safe Fence Installation",
+        "MISS DIG 811 Dig Notice Placement",
+        "Hand Excavation in the Caution Zone",
+        "Cedar Privacy Fence Installation",
+        "Pressure-Treated Pine Fence Installation",
+        "Fence Gate and Access Panel Construction",
+        "Fence Removal and Disposal",
+        "Fence Repair and Post Reset",
+        "Fence Staining and Sealing"
+      ],
+      "audience": {
+        "@type": "Audience",
+        "audienceType": [
+          "Homeowners in Oakland County planning a fence on a lot with a recorded utility easement",
+          "Homeowners on septic systems who need a fence line that avoids the drainfield and reserve area",
+          "Owners of pre-1956 subdivision lots with county drain easements that may not appear in title work",
+          "Homeowners whose fence line crosses a drainage swale or county drain",
+          "Small commercial property owners needing perimeter demarcation"
+        ]
+      },
+      "areaServed": [
+        "Metro Detroit",
+        "Oakland County",
+        "Troy",
+        "Auburn Hills",
+        "Rochester Hills",
+        "Rochester",
+        "Novi",
+        "Bloomfield Township",
+        "Clarkston",
+        "Lake Orion",
+        "Birmingham",
+        "Royal Oak",
+        "Waterford",
+        "White Lake"
+      ]
+    }
+  ]
+}
