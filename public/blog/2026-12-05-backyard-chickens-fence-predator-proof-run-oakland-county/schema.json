@@ -1,0 +1,292 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      "@id": "https://bffence.com/#article-2026-12-05",
+      "headline": "Backyard Chickens in Oakland County: The Perimeter Fence, the Predator-Proof Run, and the Two Structures That Keep a Michigan Flock Alive",
+      "description": "A Michigan fence builder's guide to backyard chickens: what Oakland County cities actually regulate, why a privacy fence and a predator-proof run are two different structures, and the hardware cloth, apron, roof and latch specs that get a flock through a Michigan winter.",
+      "datePublished": "2026-12-05",
+      "dateModified": "2026-12-05",
+      "author": {
+        "@type": "Organization",
+        "@id": "https://bffence.com/#organization",
+        "name": "BF Fence",
+        "url": "https://bffence.com/"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "@id": "https://bffence.com/#organization",
+        "name": "BF Fence",
+        "url": "https://bffence.com/"
+      },
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "@id": "https://bffence.com/blog/2026-12-05-backyard-chickens-fence-predator-proof-run-oakland-county"
+      },
+      "image": "https://bffence.com/blog/2026-12-05-backyard-chickens-fence-predator-proof-run-oakland-county/feature_image.png",
+      "articleSection": "Pet & Family Solutions",
+      "about": {
+        "@type": "Thing",
+        "name": "Backyard chicken keeping in Oakland County, Michigan, treated as a fencing and containment problem. Covers the difference between a perimeter privacy fence and a predator-proof run; municipal animal permits and coop setbacks, including the City of Troy Animal Permit and the waiver from the Troy Animal Control Appeals Board required on lots under three-quarters of an acre, and the 2025 Oakland County Circuit Court ruling voiding a Beverly Hills ordinance that prohibited farm animals; Michigan's lack of a statewide hen limit and the limited reach of the Right to Farm Act on residential subdivision lots; species-by-species predator behavior for raccoon, red fox, coyote, red-tailed hawk, great horned owl, opossum, free-running dogs, weasel, mink and snakes with the matching build fix; 1/2-inch galvanized 19-gauge welded hardware cloth versus chicken wire, 1/4-inch mesh for weasel and snake country, staple spacing of 2 inches, 1-inch seam overlap and wrapped corners; predator apron versus vertical burial versus concrete footing with cost bands; run roofing for aerial predators and Michigan snow load; two-step latches, self-closing gates, anti-sag gate bracing and automatic pop doors; siting for setbacks, drainage, snow drift, access and utility easements; winter management through ventilation rather than heat, roost height and spacing, deep litter and unfrozen water; MDARD avian influenza biosecurity for backyard flocks; and 2026 installed cost ranges for a six-foot wood privacy fence and for run materials."
+      },
+      "keywords": [
+        "backyard chickens Oakland County",
+        "chicken coop fence Michigan",
+        "predator proof chicken run",
+        "hardware cloth vs chicken wire",
+        "predator apron chicken run",
+        "chicken coop permit Troy Michigan",
+        "Troy animal permit backyard chickens",
+        "coyote proof chicken coop Michigan",
+        "chicken coop winter Michigan",
+        "chicken run roof hawk owl",
+        "two step latch raccoon chicken coop",
+        "how deep to bury hardware cloth apron",
+        "chicken coop setback property line Michigan",
+        "fence installation Oakland County",
+        "wood fence contractor Auburn Hills",
+        "fence contractor Rochester Hills",
+        "backyard flock fencing Michigan",
+        "MDARD avian influenza backyard flock",
+        "hardware cloth 1/2 inch 19 gauge",
+        "chicken run construction Oakland County"
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://bffence.com/blog/2026-12-05-backyard-chickens-fence-predator-proof-run-oakland-county#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Do I need a permit to keep chickens in Oakland County?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "It depends on your city or township, and Michigan has no statewide rule. Troy, for example, requires an Animal Permit before the birds arrive and a waiver from the Animal Control Appeals Board on lots under three-quarters of an acre. Call your city's code enforcement or clerk's office with your address before you buy birds or build anything."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Is chicken wire strong enough for a coop or run?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. Chicken wire keeps chickens in; it does not keep predators out. Raccoons tear through it, dogs push it flat, and it has no structural rigidity. Use 1/2-inch galvanized welded hardware cloth on every opening, and 1/4-inch where weasels, mink or snakes are a concern."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How wide should a predator apron be?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Eighteen to twenty-four inches of hardware cloth laid flat on the ground around the run perimeter, stapled to the base and pinned down. A predator digs right at the wall, hits the mesh, and gives up rather than backing up to dig further out. Burying mesh 12 to 18 inches vertically works too, but it is more digging for about the same result."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Will a 6-foot privacy fence keep coyotes out?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "It helps, and it is not a guarantee. Coyotes are capable jumpers and climbers, and they dig. A six-foot fence plus a properly secured run with a buried barrier or apron is a real defense. A six-foot fence alone, with an open run behind it, is a delay."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can chickens stay outside through a Michigan winter?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes, if the coop is dry and ventilated. Chickens tolerate cold better than damp. Vent at the eave or ridge, keep the litter deep and dry, roost them at 12 inches or higher, and keep water unfrozen. Heaters are usually unnecessary and always a fire risk in a wooden coop."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How do I keep raccoons out of a chicken coop?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Three things, together: 1/2-inch hardware cloth on every opening so they cannot reach through, two-step latches on every door because they can open simple ones, and no gap over half an inch anywhere, including the eave line. Close the pop door at dusk or install an automatic door."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Does a chicken run need a roof?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "If you want the flock to survive hawks and owls, yes. An open-top run is an easy meal for a red-tailed hawk in daylight and a great horned owl at night. Hardware cloth, heavy-duty netting or a solid roof all work; solid roofing also sheds snow and keeps the run dry."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How far should a coop sit from the property line?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "That number comes from your city's zoning ordinance and varies by district, and it is usually measured to the structure, not the fence. Ask before you build, then add a buffer. Distance prevents neighbor complaints, and neighbor complaints are what turn a hobby flock into a code enforcement file."
+          }
+        }
+      ]
+    },
+    {
+      "@type": "LocalBusiness",
+      "@id": "https://bffence.com/#localbusiness",
+      "name": "BF Fence",
+      "legalName": "Renowned Value Restoration LLC",
+      "description": "Custom residential and commercial wooden fence installation, repair, cleaning, staining and restoration serving Oakland County, Michigan. Cedar and treated-wood privacy fencing built to Michigan frost depth with posts set 48 inches in concrete, plus backyard chicken compound work: perimeter privacy fence, coop siting review for municipal animal permits and zoning setbacks, framed predator-proof runs skinned in 1/2-inch galvanized welded hardware cloth, buried barriers and predator aprons, roofed runs for hawk and owl protection, two-step latch and self-closing gate hardware, and line-item written estimates across Troy, Auburn Hills, Rochester Hills, Rochester, Novi, Bloomfield Township, Clarkston, Lake Orion and the surrounding communities.",
+      "url": "https://bffence.com/",
+      "logo": "https://bffence.com/wp-content/uploads/logo.png",
+      "image": "https://bffence.com/blog/2026-12-05-backyard-chickens-fence-predator-proof-run-oakland-county/feature_image.png",
+      "telephone": "(248)604-6168",
+      "email": "estimate@bffence.com",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "2711 Williamsburg Cir",
+        "addressLocality": "Auburn Hills",
+        "addressRegion": "MI",
+        "postalCode": "48326",
+        "addressCountry": "US"
+      },
+      "areaServed": [
+        {
+          "@type": "City",
+          "name": "Troy"
+        },
+        {
+          "@type": "City",
+          "name": "Auburn Hills"
+        },
+        {
+          "@type": "City",
+          "name": "Rochester Hills"
+        },
+        {
+          "@type": "City",
+          "name": "Rochester"
+        },
+        {
+          "@type": "City",
+          "name": "Novi"
+        },
+        {
+          "@type": "City",
+          "name": "Bloomfield Hills"
+        },
+        {
+          "@type": "City",
+          "name": "Birmingham"
+        },
+        {
+          "@type": "City",
+          "name": "Clawson"
+        },
+        {
+          "@type": "City",
+          "name": "Royal Oak"
+        },
+        {
+          "@type": "City",
+          "name": "Madison Heights"
+        },
+        {
+          "@type": "City",
+          "name": "Lake Orion"
+        },
+        {
+          "@type": "City",
+          "name": "Clarkston"
+        },
+        {
+          "@type": "City",
+          "name": "Waterford"
+        },
+        {
+          "@type": "City",
+          "name": "White Lake"
+        },
+        {
+          "@type": "City",
+          "name": "Pontiac"
+        },
+        {
+          "@type": "AdministrativeArea",
+          "name": "Bloomfield Township"
+        },
+        {
+          "@type": "AdministrativeArea",
+          "name": "Independence Township"
+        },
+        {
+          "@type": "AdministrativeArea",
+          "name": "Orion Township"
+        },
+        {
+          "@type": "AdministrativeArea",
+          "name": "Oakland County"
+        }
+      ],
+      "priceRange": "$$",
+      "openingHoursSpecification": {
+        "@type": "OpeningHoursSpecification",
+        "dayOfWeek": [
+          "Monday",
+          "Tuesday",
+          "Wednesday",
+          "Thursday",
+          "Friday"
+        ],
+        "opens": "08:00",
+        "closes": "17:00"
+      },
+      "sameAs": [
+        "https://www.facebook.com/bffence",
+        "https://nextdoor.com/pages/bffence"
+      ]
+    },
+    {
+      "@type": "Service",
+      "@id": "https://bffence.com/#chicken-compound-fencing",
+      "name": "Backyard Chicken Fence, Coop Siting and Predator-Proof Run Construction in Oakland County, Michigan",
+      "description": "Fencing and containment work for backyard flocks in Oakland County, Michigan. Includes a perimeter privacy fence sized and sited for the lot, coop placement review against city animal permit rules and zoning setbacks, plat and easement review before a structure is placed, drainage and snow drift assessment, framed run construction with posts set 48 inches in concrete, 1/2-inch galvanized 19-gauge welded hardware cloth on every opening including vents and roof, 1/4-inch mesh in weasel and snake country, buried vertical barrier or 18 to 24 inch pinned predator apron, roofed run for hawk and owl protection with a pitch that sheds Michigan snow, two-step latches and spring hinges on every door and gate, self-closing gate hardware with anti-sag bracing, kickboards at the ground line, gravel trench and bottom-rail treatment, gate widths planned for wheelbarrow and bedding access, and repair or retrofit of existing runs that failed the first season.",
+      "provider": {
+        "@type": "LocalBusiness",
+        "@id": "https://bffence.com/#localbusiness"
+      },
+      "serviceType": [
+        "Backyard Chicken Perimeter Fence Installation",
+        "Coop Siting and Zoning Setback Review",
+        "Predator-Proof Run Construction",
+        "Hardware Cloth Run Retrofit",
+        "Predator Apron and Buried Barrier Installation",
+        "Roofed Run Construction for Aerial Predators",
+        "Two-Step Latch and Gate Hardware Upgrade",
+        "Self-Closing Gate Installation",
+        "Kickboard and Gravel Trench Installation",
+        "Cedar Privacy Fence Installation",
+        "Pressure-Treated Pine Fence Installation",
+        "Fence Repair and Post Reset"
+      ],
+      "audience": {
+        "@type": "Audience",
+        "audienceType": [
+          "Homeowners in Oakland County planning a first backyard flock",
+          "Families who lost birds to a predator and need the run rebuilt correctly",
+          "Homeowners who need the yard fenced before adding chickens",
+          "Owners of suburban lots where a coop must satisfy zoning setbacks and HOA covenants",
+          "Small property owners keeping poultry for egg production"
+        ]
+      },
+      "areaServed": [
+        "Metro Detroit",
+        "Oakland County",
+        "Troy",
+        "Auburn Hills",
+        "Rochester Hills",
+        "Rochester",
+        "Novi",
+        "Bloomfield Township",
+        "Clarkston",
+        "Lake Orion",
+        "Birmingham",
+        "Royal Oak",
+        "Waterford",
+        "White Lake"
+      ]
+    }
+  ]
+}
