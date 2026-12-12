@@ -1,0 +1,228 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      "@id": "https://bffence.com/#article-2026-12-12",
+      "headline": "Frost Depth and Fence Posts in Oakland County: What 42 Inches Below Grade Actually Buys You — and Why a Shallow Hole Shows Up Three Winters Later",
+      "description": "Michigan sets one frost depth for the whole state: 42 inches below grade, measured to the bottom of the footing. Here is what that number actually does for a fence post, why depth alone will not stop frost heave, and what a correct post hole looks like in Oakland County clay.",
+      "datePublished": "2026-12-12",
+      "dateModified": "2026-12-12",
+      "author": {
+        "@type": "Organization",
+        "@id": "https://bffence.com/#organization",
+        "name": "BF Fence",
+        "url": "https://bffence.com/"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "@id": "https://bffence.com/#organization",
+        "name": "BF Fence",
+        "url": "https://bffence.com/"
+      },
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "@id": "https://bffence.com/blog/2026-12-12-frost-depth-fence-posts-oakland-county"
+      },
+      "image": "https://bffence.com/blog/2026-12-12-frost-depth-fence-posts-oakland-county/feature_image.png",
+      "articleSection": "Local Durability",
+      "about": {
+        "@type": "Thing",
+        "name": "Michigan frost depth and fence post footings in Oakland County, Michigan. Covers Michigan Residential Code R403.1.4 and Michigan Administrative Code R 408.30522, which set a single statewide frost depth of 42 inches below actual grade measured to the bottom of the footing, the building official's authority to modify depth for freezing degree days, soil type, groundwater, snow depth experience and exposure, the absence of any Michigan code rule for fence post depth, R403.1.4.1 frost protection and the prohibition on footings bearing on frozen soil, and the 48-inch buried water service line depth under IRC P2603.5; frost heave mechanics including ice lens formation, nine percent expansion of water on freezing, adfreezing of frozen soil to wood posts and concrete footings, and sediment filling the void under a lifted post so it never returns to grade; Oakland County soil conditions from USDA SSURGO data including loam surface soils over Alfisols with clay-enriched subsoil and poorly drained low ground, with city-level notes for Troy, Novi, Rochester Hills, Clarkston, Lake Orion and Waterford; the four post depths commonly quoted in the county and what each one buys, including the one-third rule of thumb and why it coincides with the code number on tall privacy fences; the seven components of a correct post hole — hole diameter at three times post width, 48-inch depth, four to six inches of crushed stone, bell-shaped footing, smooth form surface, crowned concrete top and compacted backfill cap; poured concrete versus compacted gravel footings; water management around a fence line including downspout discharge, grade, plow push and landscape beds; ACI 306R cold weather concreting thresholds with 40 degrees Fahrenheit trigger, 50 to 55 degree placement temperature and 500 psi freeze protection alongside Michigan Concrete Association guidance for 4,000 psi air-entrained exterior concrete and seven-day protection at 55 degrees Fahrenheit; gate post sizing 6 to 12 inches deeper and one size larger than line posts; repair of heaved posts including why hammering does not work; a five question test of a fence estimate; and 2026 installed cost ranges for frost-depth post work."
+      },
+      "keywords": [
+        "how deep should fence posts be in Michigan",
+        "Michigan frost depth fence post",
+        "frost line Michigan 42 inches",
+        "fence post frost heave",
+        "bell footing fence post",
+        "fence post concrete depth",
+        "can you install a fence in winter Michigan",
+        "cold weather concrete fence post",
+        "gate post depth",
+        "heaved fence post repair",
+        "Michigan Residential Code R403.1.4",
+        "post depth one third rule",
+        "Oakland County clay soil fence",
+        "fence installation Oakland County",
+        "wood fence contractor Auburn Hills",
+        "fence contractor Rochester Hills",
+        "fence posts Troy Michigan",
+        "frost heave prevention",
+        "concrete vs gravel fence post",
+        "fence estimate post depth"
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://bffence.com/blog/2026-12-12-frost-depth-fence-posts-oakland-county#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "How deep should fence posts be in Michigan?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Michigan sets a statewide frost depth of 42 inches below actual grade, measured to the bottom of the footing, for exterior footings and foundation systems. Fence posts are not legally footings, so there is no code-mandated post depth — but 42 inches to the bottom of the footing is the practice that follows the code's logic. We set posts at 48 inches to the bottom of the gravel for margin."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Is 2 feet deep enough for a fence post?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "For a light four-foot garden fence in well-drained soil, 24 inches is the practical floor and it is often enough. For a six-foot privacy fence in Oakland County clay, it is not. A 24-inch footing sits entirely inside the layer that freezes and heaves, so the post becomes cargo in the first hard winter."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Do fence posts need concrete in Michigan?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "They do not need it by law, and a post set in compacted gravel can perform. In Oakland County clay, we use concrete over a gravel base because the soil holds water and a rigid, well-shaped footing is the most reliable way to keep a post plumb under wind load. What you should avoid is dry premix dumped in the hole and watered from above."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What is a bell footing, and do I need one?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "A bell footing is a hole that is wider at the bottom than at the top, so the concrete flares out under undisturbed soil. The flare and the soil weight above it resist being pulled upward. It is not required, and on a deep footing in clay it is one of the cheapest forms of insurance you can buy."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Why are my fence posts coming out of the ground?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Frost heave. Water in the soil freezes, forms ice lenses, expands, and bonds to the post — then lifts it as the ground rises. On thaw, sediment fills the space underneath, so the post never returns to its original height. Shallow depth, poor drainage, and a wide concrete collar at grade all make it worse."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Will a heaved fence post settle back on its own?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. It may drop slightly as the ground thaws, but the void under the footing fills with loose material and the post stays high. Pushing or hammering it down usually damages the post or the panel. The durable fix is to pull it and reset it at proper depth with proper drainage."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can you pour concrete for fence posts in winter?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes, with cold-weather practice. Below about 40 degrees Fahrenheit air temperature, the mix should be placed at roughly 50 to 55 degrees and protected from freezing until it reaches about 500 psi, then held warm through curing. Frozen soil must not be left under the footing. A crew that pours and leaves without protection is guessing."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Do gate posts need to be deeper than line posts?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. Gate posts carry the panel load plus the leverage of a swinging gate, so they should go 6 to 12 inches deeper than line posts and often one size larger — 6x6 rather than 4x4. Gate posts fail first when footings are shallow, and they are the most expensive posts to replace."
+          }
+        }
+      ]
+    },
+    {
+      "@type": "LocalBusiness",
+      "@id": "https://bffence.com/#localbusiness",
+      "name": "BF Fence",
+      "legalName": "Renowned Value Restoration LLC",
+      "description": "Custom residential and commercial wooden fence installation, repair, cleaning, staining and restoration serving Oakland County, Michigan. Cedar and treated-wood privacy fencing built to Michigan frost depth with posts set 48 inches in concrete over a gravel base, bell footings and crowned tops where soil requires, plus post reset and repair work for heaved or leaning fence lines, gate post oversizing and bracing, drainage assessment for downspout discharge and grade, and line-item written estimates across Troy, Auburn Hills, Rochester Hills, Rochester, Novi, Bloomfield Township, Clarkston, Lake Orion and the surrounding communities.",
+      "url": "https://bffence.com/",
+      "logo": "https://bffence.com/wp-content/uploads/logo.png",
+      "image": "https://bffence.com/blog/2026-12-12-frost-depth-fence-posts-oakland-county/feature_image.png",
+      "telephone": "(248)604-6168",
+      "email": "estimate@bffence.com",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "2711 Williamsburg Cir",
+        "addressLocality": "Auburn Hills",
+        "addressRegion": "MI",
+        "postalCode": "48326",
+        "addressCountry": "US"
+      },
+      "areaServed": [
+        { "@type": "City", "name": "Troy" },
+        { "@type": "City", "name": "Auburn Hills" },
+        { "@type": "City", "name": "Rochester Hills" },
+        { "@type": "City", "name": "Rochester" },
+        { "@type": "City", "name": "Novi" },
+        { "@type": "City", "name": "Bloomfield Hills" },
+        { "@type": "City", "name": "Birmingham" },
+        { "@type": "City", "name": "Clawson" },
+        { "@type": "City", "name": "Royal Oak" },
+        { "@type": "City", "name": "Madison Heights" },
+        { "@type": "City", "name": "Lake Orion" },
+        { "@type": "City", "name": "Clarkston" },
+        { "@type": "City", "name": "Waterford" },
+        { "@type": "City", "name": "White Lake" },
+        { "@type": "City", "name": "Pontiac" },
+        { "@type": "AdministrativeArea", "name": "Bloomfield Township" },
+        { "@type": "AdministrativeArea", "name": "Independence Township" },
+        { "@type": "AdministrativeArea", "name": "Orion Township" },
+        { "@type": "AdministrativeArea", "name": "Oakland County" }
+      ],
+      "priceRange": "$$",
+      "openingHoursSpecification": {
+        "@type": "OpeningHoursSpecification",
+        "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"],
+        "opens": "08:00",
+        "closes": "17:00"
+      },
+      "sameAs": [
+        "https://www.facebook.com/bffence",
+        "https://nextdoor.com/pages/bffence"
+      ]
+    },
+    {
+      "@type": "Service",
+      "@id": "https://bffence.com/#frost-depth-post-installation",
+      "name": "Frost-Depth Fence Post Installation and Post Reset in Oakland County, Michigan",
+      "description": "Fence post installation built to Michigan's 42-inch statewide frost depth, with posts set 48 inches to the bottom of the gravel in poured concrete. Includes site soil review against USDA data and field probing, hole diameter at roughly three times post width, four to six inches of crushed stone at the base, bell footings where clay subsoil warrants, smooth form surfaces to reduce adfreezing, crowned concrete tops that shed water, compacted backfill caps rather than open gravel columns, gate posts set 6 to 12 inches deeper and one size larger with anti-sag bracing, drainage work for downspout discharge and grade, cold-weather concreting practice for December and January installs with heated placement and blanket protection through curing, rock and ledge handling where the auger stops on a shelf, and diagnostic and reset work for heaved or leaning posts including removal and reinstallation at depth.",
+      "provider": {
+        "@type": "LocalBusiness",
+        "@id": "https://bffence.com/#localbusiness"
+      },
+      "serviceType": [
+        "Frost-Depth Fence Post Installation",
+        "Cedar Privacy Fence Installation",
+        "Pressure-Treated Pine Fence Installation",
+        "Bell Footing Post Installation",
+        "Heaved Fence Post Reset",
+        "Leaning Fence Post Repair",
+        "Gate Post Sizing and Bracing",
+        "Winter Fence Installation",
+        "Rock and Ledge Post Hole Drilling",
+        "Fence Line Drainage Correction",
+        "Post Hole Depth Assessment"
+      ],
+      "audience": {
+        "@type": "Audience",
+        "audienceType": [
+          "Homeowners in Oakland County comparing fence estimates",
+          "Homeowners with a fence line that has heaved or gone wavy",
+          "Buyers who need a gate that still latches after five winters",
+          "Property owners on clay or low ground where water stands",
+          "Homeowners planning a winter or early-spring installation"
+        ]
+      },
+      "areaServed": [
+        "Metro Detroit",
+        "Oakland County",
+        "Troy",
+        "Auburn Hills",
+        "Rochester Hills",
+        "Rochester",
+        "Novi",
+        "Bloomfield Township",
+        "Clarkston",
+        "Lake Orion",
+        "Birmingham",
+        "Royal Oak",
+        "Waterford",
+        "White Lake"
+      ]
+    }
+  ]
+}
